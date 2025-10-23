@@ -1,0 +1,275 @@
+body {
+  background-color: #f3f4f6;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+}
+
+p {
+  font-size: 15px;
+}
+
+.navbar {
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand img {
+  transition: 0.3s;
+}
+
+.navbar-brand img:hover {
+  transform: scale(1.05);
+}
+
+.navbar a {
+  color: #333;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #007bff;
+}
+
+img.w-100 {
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+section.text-center {
+  background-color: #fff;
+  border-radius: 10px;
+  margin: 10px auto;
+  padding: 40px;
+}
+
+section.text-center h3 span {
+  color: #007bff;
+}
+
+section.text-center p {
+  font-size: 16px;
+  color: #555;
+}
+
+section.bg-light {
+  background-color: #f9f9f9 !important;
+}
+
+section.bg-light .card {
+  transition: 0.3s;
+}
+
+section.bg-light .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card {
+  transition: 0.3s;
+  border: none;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card-text {
+  font-size: 14px;
+  color: #444;
+}
+
+.btn-primary, .btn-success {
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover, .btn-success:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+section.bg-light .card p {
+  font-style: italic;
+  font-size: 15px;
+  color: #555;
+}
+
+section.bg-light .card h6 {
+  margin-top: 10px;
+}
+
+section.text-center.py-5:last-of-type {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+}
+
+section.text-center.py-5:last-of-type h4 {
+  font-weight: 700;
+}
+
+section.text-center.py-5:last-of-type .btn-success {
+  background-color: #fff;
+  color: #007bff;
+  border: none;
+}
+
+section.text-center.py-5:last-of-type .btn-success:hover {
+  background-color: #f1f1f1;
+}
+
+footer, .border-top {
+  font-size: 14px;
+  background-color: #f8f9fa;
+  color: #555;
+  padding: 15px;
+}
+
+@media (max-width: 768px) {
+  section.text-center {
+    padding: 25px 15px;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+  .navbar-brand img {
+    width: 70px;
+  }
+}
+
+section {
+  color: #333;
+  background-color: #ffffff;
+}
+
+section h3 {
+  color: #2b3a67;
+  font-weight: 700;
+}
+
+section h5 {
+  color: #2c5282;
+}
+
+section .card {
+  background: #fff;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+section .card:hover {
+  transform: translateY(-5px);
+}
+
+.btn-secondary {
+  border-radius: 25px;
+  background-color: #4e54c8;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #667eea;
+  transform: scale(1.05);
+}
+
+.bg-gradient-green {
+  background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+  border-radius: 15px;
+  color: #2f3640;
+}
+
+.contact-section-green {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+}
+
+.contact-form-green {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.contact-form-green:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contact-form-green .form-control {
+  background: #f8fff4;
+  border: 1px solid #a8d5b3;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.contact-form-green .form-control:focus {
+  border-color: #68b984;
+  box-shadow: 0 0 10px rgba(104, 185, 132, 0.6);
+}
+
+.btn-success {
+  border-radius: 25px;
+  background-color: #68b984;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  background-color: #4f9f6e;
+  transform: scale(1.05);
+}
+
+.btn-outline-dark {
+  border-radius: 25px;
+  border: 2px solid #333;
+  color: #333;
+  transition: 0.3s;
+}
+
+.btn-outline-dark:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .contact-section-green img {
+    display: none;
+  }
+}
+
+.card {
+  height: 100%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+.card img.card-img-top {
+  height: 500px; 
+  object-fit: cover; 
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card-body {
+  flex-grow: 1; 
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
